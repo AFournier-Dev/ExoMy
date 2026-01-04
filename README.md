@@ -1,18 +1,43 @@
-# ExoMy - Software Repository
-This repository contains the software to run Exomy. The [wiki](https://github.com/esa-prl/ExoMy/wiki) explains you how to use it.
+ExoMy – Modern Docker-Based Setup (AFournier-Dev Edition)
 
-![ExoMy image](https://github.com/esa-prl/ExoMy/wiki/images/renderings/2020_02_25.JPG)
+This repository contains a fully modernized, reproducible, and Docker‑based installation of ExoMy, a small open‑source rover inspired by ESA’s Rosalind Franklin Mars Rover.
+This version is tailored for Raspberry Pi OS Bookworm, ROS Noetic, and a clean Docker workflow designed for reliability and easy restoration.
 
-# ExoMy Project Structure
+It includes:
 
-### [Website](https://esa-prl.github.io/ExoMy/)
-There is a website about ExoMy. It does not help you build it, but is still nice to look at.
+    A complete ROS workspace
 
-### [Wiki](https://github.com/esa-prl/ExoMy/wiki)
-The [wiki](https://github.com/esa-prl/ExoMy/wiki) contains step by step instructions on how the 3D-printed rover ExoMy can be built, controlled and customized. 
+    A lightweight web interface for remote control
 
-### [Documentation Repository](https://github.com/esa-prl/ExoMy)
-This repository contains all the files of the documentation of ExoMy. Just click on [*Releases*](https://github.com/esa-prl/ExoMy/releases) and download the files of the latest release. They are explained further in the [wiki](https://github.com/esa-prl/ExoMy/wiki).
+    A modernized joystick parser
+
+    All calibration scripts
+
+    A reproducible Docker build context (exomy_build/)
+
+    A clean run_exomy.sh launcher
+
+    A fully calibrated exomy.yaml
+
+This repository represents the exact working configuration running on my physical rover.
+🚀 Features
+
+    Fully containerized ROS Noetic (no ROS installed on the host Pi)
+
+    Reproducible Docker image using a clean build context
+
+    Web-based control interface (joystick + camera streaming)
+
+    Joystick support (Logitech F710)
+
+    Motor and steering calibration tools
+
+    Clean Python 3 compatibility fixes
+
+    Modernized scripts and improved reliability
+
+📦 Repository Structure
+Code
 
 ### Social Media
 <!-- Add icon library -->
