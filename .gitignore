@@ -1,3 +1,25 @@
 *.STL
 *.STEP
 *~$
+
+# ROS build artifacts
+build/
+devel/
+logs/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Docker artifacts
+*.tar
+
+# System files
+.DS_Store
+
+# Temporary files
+*.swp
+*.swo
+
+# Backup folders
+backup/
